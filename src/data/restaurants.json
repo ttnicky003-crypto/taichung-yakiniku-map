@@ -1,0 +1,1472 @@
+[
+  {
+    "id": "smile",
+    "name": "燒肉Smile",
+    "verified": true,
+    "tiers": [
+      300,
+      500,
+      1500
+    ],
+    "minPrice": 230,
+    "maxPrice": 1288,
+    "priceNote": "一般門市套餐約 328–1,288 元，加一成服務費。梧棲菜單不同，最低約 260–280。部分輕享吧門市另有 230 元的組合。官網菜單頁沒有印出金額。",
+    "sourceUrl": "https://baliman.tw/blog/post/yakiniku-smile-menu",
+    "sourceLabel": "BALIMAN（轉錄 2026-09 菜單）",
+    "branches": [
+      {
+        "id": "smile-1",
+        "branchName": "一中店",
+        "address": "臺中市北區育才街3號1樓",
+        "lat": 24.148996,
+        "lng": 120.686552
+      },
+      {
+        "id": "smile-2",
+        "branchName": "中科店",
+        "address": "臺中市西屯區國安一路6號2樓",
+        "lat": 24.19053,
+        "lng": 120.615489
+      },
+      {
+        "id": "smile-3",
+        "branchName": "高工店",
+        "address": "臺中市南區高工路388之9號",
+        "lat": 24.114135,
+        "lng": 120.667574
+      },
+      {
+        "id": "smile-4",
+        "branchName": "梧棲大智店",
+        "address": "臺中市梧棲區大智路二段222號",
+        "lat": 24.258855,
+        "lng": 120.537031
+      },
+      {
+        "id": "smile-5",
+        "branchName": "豐原店",
+        "address": "臺中市豐原區向陽路188號1樓",
+        "lat": 24.25214,
+        "lng": 120.725808
+      },
+      {
+        "id": "smile-6",
+        "branchName": "景賢店",
+        "address": "臺中市北屯區景賢路226號",
+        "lat": 24.166961,
+        "lng": 120.724711
+      },
+      {
+        "id": "smile-7",
+        "branchName": "文心秀泰店",
+        "address": "臺中市南屯區文心南路289號6樓",
+        "lat": 24.129285,
+        "lng": 120.646017
+      },
+      {
+        "id": "smile-8",
+        "branchName": "市政店",
+        "address": "臺中市西屯區文心路二段215號",
+        "lat": 24.160173,
+        "lng": 120.647678
+      }
+    ]
+  },
+  {
+    "id": "hum",
+    "name": "哼！燒肉",
+    "verified": true,
+    "tiers": [
+      300,
+      800,
+      1000
+    ],
+    "minPrice": 280,
+    "maxPrice": 999,
+    "priceNote": "朝富店套餐約 280–999 元、不收服務費。另有頁面把燒肉放題寫成 699 與 899 元並加一成，兩種標價都先列上。",
+    "sourceUrl": "https://supertaste.tvbs.com.tw/food/348822",
+    "sourceLabel": "食尚玩家",
+    "branches": [
+      {
+        "id": "hum-1",
+        "branchName": "朝富店",
+        "address": "臺中市西屯區朝富路252號2樓",
+        "lat": 24.163453,
+        "lng": 120.635271
+      },
+      {
+        "id": "hum-2",
+        "branchName": "五常店",
+        "address": "臺中市北區五常街51號",
+        "lat": 24.153921,
+        "lng": 120.680654
+      }
+    ]
+  },
+  {
+    "id": "oneone",
+    "name": "ONE&ONE燒肉",
+    "verified": true,
+    "tiers": [
+      300,
+      500
+    ],
+    "minPrice": 280,
+    "maxPrice": 520,
+    "priceNote": "官網有套餐名稱、沒印金額。食記寫文心店 280 元起，大里店約 290–520。大墩店不在目前官網據點，已拿掉。",
+    "sourceUrl": "https://yakiniku-one.com/one%e6%93%9a%e9%bb%9e/",
+    "sourceLabel": "ONE&ONE 官網（地址）",
+    "branches": [
+      {
+        "id": "oneone-1",
+        "branchName": "大里總店",
+        "address": "臺中市大里區大明路307巷1號",
+        "lat": 24.114213,
+        "lng": 120.680876
+      },
+      {
+        "id": "oneone-2",
+        "branchName": "文心店",
+        "address": "臺中市南屯區文心路一段521號B1",
+        "lat": 24.15414,
+        "lng": 120.646305
+      },
+      {
+        "id": "oneone-3",
+        "branchName": "iFG遠雄店",
+        "address": "臺中市東區復興路四段186號B1",
+        "lat": 24.135473,
+        "lng": 120.687674
+      },
+      {
+        "id": "oneone-4",
+        "branchName": "霧峰店",
+        "address": "臺中市霧峰區育群路15號",
+        "lat": 24.064085,
+        "lng": 120.697842
+      }
+    ]
+  },
+  {
+    "id": "tessen",
+    "name": "鉄鮮森",
+    "verified": true,
+    "tiers": [
+      300,
+      1000
+    ],
+    "minPrice": 228,
+    "maxPrice": 968,
+    "priceNote": "2026 年報導最低套餐 290 元。較早的東海店報導寫 228–968 元。黎明店不在 2026 年的兩店名單裡，已拿掉。",
+    "sourceUrl": "https://supertaste.tvbs.com.tw/food/358800",
+    "sourceLabel": "食尚玩家",
+    "branches": [
+      {
+        "id": "tessen-1",
+        "branchName": "iFG新時代店",
+        "address": "臺中市東區復興路四段186號6樓",
+        "lat": 24.135473,
+        "lng": 120.687674
+      },
+      {
+        "id": "tessen-2",
+        "branchName": "東海JMall店",
+        "address": "臺中市西屯區臺灣大道四段1038號",
+        "lat": 24.183306,
+        "lng": 120.615672
+      }
+    ]
+  },
+  {
+    "id": "masamune",
+    "name": "燒肉政宗",
+    "verified": true,
+    "tiers": [
+      300
+    ],
+    "minPrice": 300,
+    "maxPrice": 400,
+    "priceNote": "官網寫肉品盛合 300 元起，飯湯與升級另計；同頁平均客單 400 元起。南屯店已於 2024 年 8 月關閉。",
+    "sourceUrl": "https://luigitaiwan.com/locations/masamune-beitun/",
+    "sourceLabel": "路易奇餐飲集團官網",
+    "branches": [
+      {
+        "id": "masamune-1",
+        "branchName": "北屯店",
+        "address": "臺中市北屯區遼陽五街13號1樓",
+        "lat": 24.172247,
+        "lng": 120.69177
+      }
+    ]
+  },
+  {
+    "id": "yizong",
+    "name": "燒肉壹宗",
+    "verified": true,
+    "tiers": [
+      300,
+      500,
+      800
+    ],
+    "minPrice": 340,
+    "maxPrice": 888,
+    "priceNote": "套餐 340 元起。食記另列三拼豚肉 500、肉肉 MIX 520、海陸牛肉 888，皆為一人套餐，不收服務費。",
+    "sourceUrl": "https://taiwan17go.com/yizong-yakiniku/",
+    "sourceLabel": "熱血台中",
+    "branches": [
+      {
+        "id": "yizong-1",
+        "branchName": "益民店",
+        "address": "臺中市北區錦南街19號1樓",
+        "lat": 24.153779,
+        "lng": 120.688189
+      }
+    ]
+  },
+  {
+    "id": "zaka",
+    "name": "札卡燒肉",
+    "verified": true,
+    "tiers": [
+      500,
+      800,
+      1000,
+      1500
+    ],
+    "minPrice": 430,
+    "maxPrice": 1540,
+    "priceNote": "逢甲是一人套餐，約 430–1,090，低消 300，加一成清潔費。南屯雙人套餐 2,980 與 3,080，換算一人約 1,490 與 1,540。食尚玩家寫雙人套餐 1,980 元起。",
+    "sourceUrl": "https://evatravel.tw/zaka-yakiniku-fengjia/",
+    "sourceLabel": "食記轉錄（逢甲）／艾瑞絲（南屯）",
+    "branches": [
+      {
+        "id": "zaka-1",
+        "branchName": "逢甲店",
+        "address": "臺中市西屯區福星北路29號",
+        "lat": 24.183421,
+        "lng": 120.644578
+      },
+      {
+        "id": "zaka-2",
+        "branchName": "漢口店",
+        "address": "臺中市北區漢口路四段387號",
+        "lat": 24.167223,
+        "lng": 120.684449
+      },
+      {
+        "id": "zaka-3",
+        "branchName": "南屯店",
+        "address": "臺中市南屯區永春東七路883號1樓",
+        "lat": 24.150185,
+        "lng": 120.633089
+      }
+    ]
+  },
+  {
+    "id": "kotono",
+    "name": "小十燒肉",
+    "verified": true,
+    "tiers": [
+      300,
+      500,
+      800
+    ],
+    "minPrice": 200,
+    "maxPrice": 888,
+    "priceNote": "每人低消 200 元，加一成。2025 年春午間套餐豬肉 368、牛肉 468。海陸牛肉套餐 888。低消不是一套餐的總價。",
+    "sourceUrl": "https://safood.tw/xiaoshi2",
+    "sourceLabel": "剎有其食",
+    "branches": [
+      {
+        "id": "kotono-1",
+        "branchName": "公益店",
+        "address": "臺中市南屯區公益路二段25號2樓",
+        "lat": 24.150576,
+        "lng": 120.651774
+      }
+    ]
+  },
+  {
+    "id": "rouhanghang",
+    "name": "肉夯夯韓式燒肉",
+    "verified": true,
+    "tiers": [
+      500
+    ],
+    "minPrice": 429,
+    "maxPrice": 489,
+    "priceNote": "平日午餐 429、平日晚餐 489，假日也在 500 元以內。肉品或海鮮升級另加。加一成，限時 100 分鐘。",
+    "sourceUrl": "https://shin.tw/ru-hang-hang/",
+    "sourceLabel": "新台中的100種玩法",
+    "branches": [
+      {
+        "id": "rouhanghang-1",
+        "branchName": "新時代店",
+        "address": "臺中市東區復興路四段186號11樓",
+        "lat": 24.135473,
+        "lng": 120.687674
+      }
+    ]
+  },
+  {
+    "id": "parkshu",
+    "name": "朴庶韓國烤肉",
+    "verified": true,
+    "tiers": [
+      300,
+      500,
+      800,
+      1500
+    ],
+    "minPrice": 200,
+    "maxPrice": 1388,
+    "priceNote": "北屯店吃到飽約 488–1,388（晚餐通常再加 100）。2025 年 4 月官網另公告個人冷藏肉套餐 200 元起。文心店吃到飽約 488，假日與晚餐有 558 或 588 兩種寫法。皆另加一成。",
+    "sourceUrl": "https://www.jhujian.com.tw/parkshukoreanbbq/tw/news/detail/%E6%9C%B4%E5%BA%B6%E5%8F%B0%E4%B8%AD%E5%8C%97%E5%B1%AF%20%E6%96%B0%E6%A8%A1%E5%BC%8F%E9%96%8B%E5%B9%95%E6%85%B6",
+    "sourceLabel": "築間官網（朴庶）",
+    "branches": [
+      {
+        "id": "parkshu-1",
+        "branchName": "北屯店",
+        "address": "臺中市北屯區崇德九路455號2樓",
+        "lat": 24.18676,
+        "lng": 120.685349
+      },
+      {
+        "id": "parkshu-2",
+        "branchName": "文心店",
+        "address": "臺中市西屯區文心路二段568號",
+        "lat": 24.158495,
+        "lng": 120.647246
+      }
+    ]
+  },
+  {
+    "id": "zhudui",
+    "name": "豬對有韓式烤肉",
+    "verified": true,
+    "tiers": [
+      300,
+      500
+    ],
+    "minPrice": 359,
+    "maxPrice": 439,
+    "priceNote": "平日中午 359，平日晚上與假日 439，另加一成清潔費。三家店的標價一致。",
+    "sourceUrl": "https://fun.taichung.gov.tw/shop/view/35497",
+    "sourceLabel": "臺中購物節（工學店）",
+    "branches": [
+      {
+        "id": "zhudui-1",
+        "branchName": "逢甲店",
+        "address": "臺中市西屯區福星路249號",
+        "lat": 24.182479,
+        "lng": 120.644262
+      },
+      {
+        "id": "zhudui-2",
+        "branchName": "工學店",
+        "address": "臺中市南區工學路104號",
+        "lat": 24.117081,
+        "lng": 120.661911
+      },
+      {
+        "id": "zhudui-3",
+        "branchName": "精武店",
+        "address": "臺中市東區精武東路105號2樓",
+        "lat": 24.149514,
+        "lng": 120.709414
+      }
+    ]
+  },
+  {
+    "id": "haohao",
+    "name": "好好吃肉韓式烤肉",
+    "verified": true,
+    "tiers": [
+      300,
+      500
+    ],
+    "minPrice": 299,
+    "maxPrice": 429,
+    "priceNote": "逢甲店頁面寫平日午餐與下午 299、晚餐 389、假日 429，另加一成。一中店 2023 年食記的時段價不同，一併列上。目錄寫僅供參考。",
+    "sourceUrl": "https://www.fonfood.com/store/8257949",
+    "sourceLabel": "愛食記目錄",
+    "branches": [
+      {
+        "id": "haohao-1",
+        "branchName": "一中店",
+        "address": "臺中市北區三民路三段172號",
+        "lat": 24.152297,
+        "lng": 120.685365
+      },
+      {
+        "id": "haohao-2",
+        "branchName": "公益店",
+        "address": "臺中市南屯區大墩路632之3號",
+        "lat": 24.150588,
+        "lng": 120.650048
+      },
+      {
+        "id": "haohao-3",
+        "branchName": "逢甲店",
+        "address": "臺中市西屯區福星路542之1號",
+        "lat": 24.176393,
+        "lng": 120.645116
+      }
+    ]
+  },
+  {
+    "id": "men",
+    "name": "燒肉MEN",
+    "verified": true,
+    "tiers": [
+      500,
+      1000,
+      1500
+    ],
+    "minPrice": 499,
+    "maxPrice": 1500,
+    "priceNote": "個人套餐 499 元起。雙人套餐 1,899、2,199、2,999，這裡除以二。另加一成清潔費。",
+    "sourceUrl": "https://niniandblue.com/blog/post/yakiniku-men",
+    "sourceLabel": "Nini and Blue",
+    "branches": [
+      {
+        "id": "men-1",
+        "branchName": "朝富店",
+        "address": "臺中市西屯區朝富路38號",
+        "lat": 24.1669,
+        "lng": 120.637544
+      }
+    ]
+  },
+  {
+    "id": "ohyaki",
+    "name": "Oh! Yaki精緻炭火燒肉",
+    "verified": true,
+    "tiers": [
+      500,
+      800,
+      1000
+    ],
+    "minPrice": 649,
+    "maxPrice": 999,
+    "priceNote": "崇德店粉專：649、749、899、999，加一成。中美店粉專公告 2026/11/1 為最後營業日，沒有放上地圖。",
+    "sourceUrl": "https://www.facebook.com/106741265471490",
+    "sourceLabel": "Oh! Yaki 崇德店粉專",
+    "branches": [
+      {
+        "id": "ohyaki-1",
+        "branchName": "崇德店",
+        "address": "臺中市北屯區崇德路二段130號1樓",
+        "lat": 24.171122,
+        "lng": 120.685656
+      }
+    ]
+  },
+  {
+    "id": "yangjiao",
+    "name": "羊角炭火燒肉",
+    "verified": true,
+    "tiers": [
+      800,
+      1000,
+      1500,
+      2000
+    ],
+    "minPrice": 869,
+    "maxPrice": 1969,
+    "priceNote": "2026 年 10 月食記的四人吃到飽價：869、1,169、1,269、1,969，平假日相同，加一成。",
+    "sourceUrl": "https://sunnylife.tw/yangjiao869/",
+    "sourceLabel": "陽光生活",
+    "branches": [
+      {
+        "id": "yangjiao-1",
+        "branchName": "文心店",
+        "address": "臺中市西屯區文心路三段186號",
+        "lat": 24.168675,
+        "lng": 120.655535
+      }
+    ]
+  },
+  {
+    "id": "yonggui",
+    "name": "永桂燒肉韓食",
+    "verified": true,
+    "tiers": [
+      300,
+      500,
+      800
+    ],
+    "minPrice": 330,
+    "maxPrice": 760,
+    "priceNote": "套餐 330 元起。剎有其食列 2 號餐 330（150 克）、5 號餐 530（210 克）、8 號餐 760（270 克）。上報把 8 號餐 210 克寫成 660，兩種寫法都先留註。",
+    "sourceUrl": "https://safood.tw/eika",
+    "sourceLabel": "剎有其食",
+    "branches": [
+      {
+        "id": "yonggui-1",
+        "branchName": "廣三SOGO店",
+        "address": "臺中市西區臺灣大道二段459號14樓",
+        "lat": 24.155267,
+        "lng": 120.661778
+      }
+    ]
+  },
+  {
+    "id": "koubo",
+    "name": "炭火燒肉工房",
+    "verified": true,
+    "tiers": [
+      500,
+      800
+    ],
+    "minPrice": 639,
+    "maxPrice": 799,
+    "priceNote": "美村店食記為 639 與 799，不收服務費。沙鹿店 2026 年報導成人均一價 680。市府頁只列美村、沒印金額。",
+    "sourceUrl": "https://linnote.com/charcoal-grilled-meat-workshop/",
+    "sourceLabel": "勞鼠（美村）／UpToGo（沙鹿）",
+    "branches": [
+      {
+        "id": "koubo-1",
+        "branchName": "美村店",
+        "address": "臺中市西區美村路一段412號",
+        "lat": 24.143621,
+        "lng": 120.661518
+      },
+      {
+        "id": "koubo-2",
+        "branchName": "沙鹿店",
+        "address": "臺中市沙鹿區北中東街1號",
+        "lat": 24.227349,
+        "lng": 120.573602
+      }
+    ]
+  },
+  {
+    "id": "ishi",
+    "name": "石頭日式炭火燒肉",
+    "verified": true,
+    "tiers": [
+      500,
+      800,
+      1000,
+      1500
+    ],
+    "minPrice": 599,
+    "maxPrice": 1299,
+    "priceNote": "豐原館平日中午 599 起，晚餐與假日 699 起，升級到 899。漢口尊貴館為 799、999、1,299，沒有午餐。皆加一成。",
+    "sourceUrl": "https://www.opentable.com.tw/restaurant/profile/181694",
+    "sourceLabel": "OpenTable（豐原）／BALIMAN（漢口）",
+    "branches": [
+      {
+        "id": "ishi-1",
+        "branchName": "豐原店",
+        "address": "臺中市豐原區圓環東路819號",
+        "lat": 24.255378,
+        "lng": 120.729627
+      },
+      {
+        "id": "ishi-2",
+        "branchName": "漢口店",
+        "address": "臺中市西屯區漢口路二段148號",
+        "lat": 24.165693,
+        "lng": 120.6632
+      }
+    ]
+  },
+  {
+    "id": "oratano",
+    "name": "俺達の肉屋",
+    "verified": true,
+    "tiers": [
+      3000
+    ],
+    "minPrice": 3000,
+    "maxPrice": 4000,
+    "priceNote": "英文訂位頁寫單點均價約 3,000–3,500，固定套餐一人 3,480，加一成。中文訂位文字寫人均約 4,000。地址以訂位頁與米其林的公益路 194 之 1 號為準。",
+    "sourceUrl": "https://inline.app/booking/oretachinonikuya/-LhGnLuc5nUT8R5sFAVD",
+    "sourceLabel": "inline 訂位頁",
+    "branches": [
+      {
+        "id": "oratano-1",
+        "branchName": "公益店",
+        "address": "臺中市西區公益路194之1號",
+        "lat": 24.151025,
+        "lng": 120.656512
+      }
+    ]
+  },
+  {
+    "id": "zhiban",
+    "name": "脂板前炭火燒肉",
+    "verified": true,
+    "tiers": [
+      1500,
+      2000,
+      3000
+    ],
+    "minPrice": 1280,
+    "maxPrice": 3000,
+    "priceNote": "官網單人盛合 1,280、1,580、1,980。雙人套餐 4,000 與 6,000，換算一人 2,000 與 3,000。低消 2,000，不含一成服務費。數字印在 2019 年貼文旁，頁面沒寫之後有沒有改。",
+    "sourceUrl": "https://www.abura.com.tw/abura_yakiniku/",
+    "sourceLabel": "脂板前官網",
+    "branches": [
+      {
+        "id": "zhiban-1",
+        "branchName": "本店",
+        "address": "臺中市西區五權六街61巷1號",
+        "lat": 24.135912,
+        "lng": 120.662312
+      }
+    ]
+  },
+  {
+    "id": "akasaka",
+    "name": "赤坂屋日式炭烤燒肉",
+    "verified": true,
+    "tiers": [
+      1000,
+      1500,
+      3000
+    ],
+    "minPrice": 1200,
+    "maxPrice": 3300,
+    "priceNote": "訂位頁寫低消 1,200、均消約 3,300 以上。2026 年父親節與七夕低消改 1,500。包廂 6–12 人低消 2,500，沒有放進一般級距。",
+    "sourceUrl": "https://fun.taichung.gov.tw/shop/view/31436",
+    "sourceLabel": "臺中購物節（地址）／inline（價格）",
+    "branches": [
+      {
+        "id": "akasaka-1",
+        "branchName": "公益店",
+        "address": "臺中市西區公益路79號",
+        "lat": 24.15068,
+        "lng": 120.667309
+      }
+    ]
+  },
+  {
+    "id": "kodo",
+    "name": "KODO和牛燒肉",
+    "verified": true,
+    "tiers": [
+      1500,
+      2000,
+      3000
+    ],
+    "minPrice": 1500,
+    "maxPrice": 3400,
+    "priceNote": "店家訂位頁寫尚未提供菜單。食記轉錄雙人套餐 2,999–6,799，以及雙人 4,999，這裡除以二。加一成。北屯店與公益店用同一組數字。",
+    "sourceUrl": "https://www.panxing.com.tw/kodo%E5%92%8C%E7%89%9B%E7%87%92%E8%82%89%E5%BA%97",
+    "sourceLabel": "磐石（地址）／食記（價格）",
+    "branches": [
+      {
+        "id": "kodo-1",
+        "branchName": "公益店",
+        "address": "臺中市西區公益路260號",
+        "lat": 24.151089,
+        "lng": 120.654648
+      },
+      {
+        "id": "kodo-2",
+        "branchName": "北屯店",
+        "address": "臺中市北屯區梅川東路五段131號4樓",
+        "lat": 24.185069,
+        "lng": 120.682341
+      }
+    ]
+  },
+  {
+    "id": "rakken",
+    "name": "樂軒和牛專門店",
+    "verified": true,
+    "tiers": [
+      3000,
+      5000
+    ],
+    "minPrice": 3580,
+    "maxPrice": 4400,
+    "priceNote": "2024 年報導：戰斧套餐每人 3,580；令和六年套餐雙人 8,800，換算一人 4,400。另有以日圓計價的套餐，沒有自行換匯。2024 年報導曾更名樂軒十二牛庵。",
+    "sourceUrl": "https://www.upmedia.mg/tw/lifestyle/food/210781",
+    "sourceLabel": "上報（2024）",
+    "branches": [
+      {
+        "id": "rakken-1",
+        "branchName": "台中店",
+        "address": "臺中市南屯區惠文路328號",
+        "lat": 24.143228,
+        "lng": 120.643144
+      }
+    ]
+  },
+  {
+    "id": "teizo",
+    "name": "締藏和牛燒肉",
+    "verified": true,
+    "tiers": [
+      2000
+    ],
+    "minPrice": 2500,
+    "maxPrice": 2500,
+    "priceNote": "OpenTable 頁寫 130 公分以上每人低消 2,500。沒有查到具名套餐價錢。兒童低消 1,200 不列入成人級距。",
+    "sourceUrl": "https://www.opentable.com.tw/restaurant/profile/177419",
+    "sourceLabel": "OpenTable",
+    "branches": [
+      {
+        "id": "teizo-1",
+        "branchName": "本店",
+        "address": "臺中市南屯區大觀路36號",
+        "lat": 24.145001,
+        "lng": 120.642743
+      }
+    ]
+  },
+  {
+    "id": "emperor",
+    "name": "和牛EMPEROR",
+    "verified": true,
+    "tiers": [
+      3000
+    ],
+    "minPrice": 2900,
+    "maxPrice": 2900,
+    "priceNote": "官網 EMPEROR 套餐 2,900 元一人。同頁單點從牛舌 650 到神戶菲力 3,200，那些是單品不是一整餐，沒有放進級距。",
+    "sourceUrl": "https://wagyu-emperor.com/",
+    "sourceLabel": "和牛 EMPEROR 官網",
+    "branches": [
+      {
+        "id": "emperor-1",
+        "branchName": "本店",
+        "address": "臺中市西屯區大墩十九街239號",
+        "lat": 24.159288,
+        "lng": 120.649804
+      }
+    ]
+  },
+  {
+    "id": "sagano",
+    "name": "佐賀野仁",
+    "verified": true,
+    "tiers": [
+      1000,
+      3000
+    ],
+    "minPrice": 1140,
+    "maxPrice": 3999,
+    "priceNote": "食記轉錄菜單：吃到飽 2,980，日本濕式熟成和牛放題 3,999，雙人頂級套餐 2,280（換算一人 1,140）。不是店家官網價目。",
+    "sourceUrl": "https://sunnylife.tw/a5-beef-menu/",
+    "sourceLabel": "陽光生活（菜單轉錄）",
+    "branches": [
+      {
+        "id": "sagano-1",
+        "branchName": "本店",
+        "address": "臺中市南屯區龍富路四段583號2樓",
+        "lat": 24.151097,
+        "lng": 120.62623
+      }
+    ]
+  },
+  {
+    "id": "isseki",
+    "name": "精誠壹山",
+    "verified": true,
+    "tiers": [
+      1500,
+      2000,
+      3000
+    ],
+    "minPrice": 1290,
+    "maxPrice": 2844,
+    "priceNote": "2025-08 與 2026-07 食記都寫雙人套餐 2,580 起。另有雙人 3,680 與 5,688。這裡除以二。加一成。各篇起價不完全一樣。",
+    "sourceUrl": "https://sunnylife.tw/13yakiniku-menu/",
+    "sourceLabel": "陽光生活",
+    "branches": [
+      {
+        "id": "isseki-1",
+        "branchName": "本店",
+        "address": "臺中市西區精誠路13號",
+        "lat": 24.155763,
+        "lng": 120.65648
+      }
+    ]
+  },
+  {
+    "id": "kashiwa",
+    "name": "柏和牛燒肉",
+    "verified": true,
+    "tiers": [
+      800,
+      1500,
+      2000
+    ],
+    "minPrice": 800,
+    "maxPrice": 2450,
+    "priceNote": "OpenTable：2026/9/1 起和牛套餐每位 2,450，加一成。訂位頁另寫不吃牛低消 1,500、晚場低消 800。",
+    "sourceUrl": "https://www.opentable.com.tw/restaurant/profile/186566",
+    "sourceLabel": "OpenTable",
+    "branches": [
+      {
+        "id": "kashiwa-1",
+        "branchName": "本店",
+        "address": "臺中市西屯區大墩二十街167號",
+        "lat": 24.160552,
+        "lng": 120.650604
+      }
+    ]
+  },
+  {
+    "id": "hutong",
+    "name": "瑚同燒肉夜食",
+    "verified": true,
+    "tiers": [
+      1000,
+      1500
+    ],
+    "minPrice": 1200,
+    "maxPrice": 1500,
+    "priceNote": "胡同 6 號店。官網問答寫平均約 1,200–1,500 元一人，僅供參考；一般座位沒有低消，結帳加一成。",
+    "sourceUrl": "https://www.gyenhutong.com.tw/store/display/8",
+    "sourceLabel": "胡同燒肉官網",
+    "branches": [
+      {
+        "id": "hutong-1",
+        "branchName": "台中店",
+        "address": "臺中市西屯區東興路三段366號",
+        "lat": 24.157415,
+        "lng": 120.655141
+      }
+    ]
+  },
+  {
+    "id": "wuma",
+    "name": "屋馬燒肉",
+    "verified": true,
+    "tiers": [
+      1000,
+      1500,
+      3000
+    ],
+    "minPrice": 1190,
+    "maxPrice": 2840,
+    "priceNote": "2026 年 10 月菜單轉錄為雙人套餐：豪華牛小排 2,380、極盛豚肉 2,580、澳洲和牛 2,680、匠心旬選 3,280、極選全牛 5,680。這裡除以二。餐點加一成。園邸店 2025 年 5 月起停業整修，沒有放上地圖。",
+    "sourceUrl": "https://baliman.tw/blog/post/umai-menu",
+    "sourceLabel": "BALIMAN（轉錄官網菜單）",
+    "branches": [
+      {
+        "id": "wuma-1",
+        "branchName": "文心店",
+        "address": "臺中市南屯區文心路一段436號",
+        "lat": 24.151035,
+        "lng": 120.647077
+      },
+      {
+        "id": "wuma-2",
+        "branchName": "中港店",
+        "address": "臺中市西屯區臺灣大道三段300號",
+        "lat": 24.165745,
+        "lng": 120.644563
+      },
+      {
+        "id": "wuma-3",
+        "branchName": "國安店",
+        "address": "臺中市西屯區國安一路168號B1之2",
+        "lat": 24.192234,
+        "lng": 120.612064
+      },
+      {
+        "id": "wuma-4",
+        "branchName": "崇德店",
+        "address": "臺中市北屯區崇德路二段369號",
+        "lat": 24.179556,
+        "lng": 120.685757
+      },
+      {
+        "id": "wuma-5",
+        "branchName": "中友店",
+        "address": "臺中市北區育才北路69號",
+        "lat": 24.15307,
+        "lng": 120.68391
+      },
+      {
+        "id": "wuma-6",
+        "branchName": "文心秀泰店",
+        "address": "臺中市南屯區文心南路289號5樓",
+        "lat": 24.129285,
+        "lng": 120.646017
+      }
+    ]
+  },
+  {
+    "id": "chaliu",
+    "name": "茶六燒肉堂",
+    "verified": true,
+    "tiers": [
+      500,
+      800,
+      1000,
+      1500,
+      2000
+    ],
+    "minPrice": 644,
+    "maxPrice": 2190,
+    "priceNote": "2026 年 10 月菜單轉錄為雙人套餐，從午間 1,288 到日本 A5 4,380，這裡除以二，加一成。朝富店地址用市府頁的朝富路 202 號。中清店市府頁寫 3 樓、OpenTable 寫 2 樓，地址先標 2 樓。",
+    "sourceUrl": "https://baliman.tw/blog/post/chaliu-menu",
+    "sourceLabel": "BALIMAN（轉錄菜單）",
+    "branches": [
+      {
+        "id": "chaliu-1",
+        "branchName": "新朝富店",
+        "address": "臺中市西屯區朝富路202號",
+        "lat": 24.164074,
+        "lng": 120.635723
+      },
+      {
+        "id": "chaliu-2",
+        "branchName": "公益店",
+        "address": "臺中市西區公益路268號",
+        "lat": 24.151111,
+        "lng": 120.654416
+      },
+      {
+        "id": "chaliu-3",
+        "branchName": "中清店",
+        "address": "臺中市北屯區中清路二段1037號2樓",
+        "lat": 24.190317,
+        "lng": 120.66109
+      },
+      {
+        "id": "chaliu-4",
+        "branchName": "東山店",
+        "address": "臺中市北屯區東山路一段327號",
+        "lat": 24.176343,
+        "lng": 120.722766
+      }
+    ]
+  },
+  {
+    "id": "mori",
+    "name": "森森燒肉",
+    "verified": true,
+    "tiers": [
+      1000,
+      1500,
+      2000
+    ],
+    "minPrice": 990,
+    "maxPrice": 1890,
+    "priceNote": "有寫明人數的是雙人套餐 1,980、2,380、2,830、3,780，這裡除以二。Asta 表上的 1,980／2,280 沒有寫是一人還是一整套，沒有另外再算一次。",
+    "sourceUrl": "https://uptogo.com.tw/%E7%BE%8E%E9%A3%9F/%E6%A3%AE%E6%A3%AE%E7%87%92%E8%82%89%E4%B8%80%E4%BA%BA%E5%A4%9A%E5%B0%91%E9%8C%A2%EF%BC%9F/",
+    "sourceLabel": "UpToGo",
+    "branches": [
+      {
+        "id": "mori-1",
+        "branchName": "公益店",
+        "address": "臺中市南屯區公益路二段211號",
+        "lat": 24.15065,
+        "lng": 120.646031
+      },
+      {
+        "id": "mori-2",
+        "branchName": "中科店",
+        "address": "臺中市西屯區臺灣大道四段1316號",
+        "lat": 24.184781,
+        "lng": 120.609323
+      },
+      {
+        "id": "mori-3",
+        "branchName": "洲際店",
+        "address": "臺中市北屯區昌平東二路137號",
+        "lat": 24.187608,
+        "lng": 120.687371
+      },
+      {
+        "id": "mori-4",
+        "branchName": "站前秀泰店",
+        "address": "臺中市東區南京路66號S2館1樓",
+        "lat": 24.14025,
+        "lng": 120.691799
+      }
+    ]
+  },
+  {
+    "id": "laojing",
+    "name": "老井極上燒肉",
+    "verified": true,
+    "tiers": [
+      1000,
+      1500,
+      2000,
+      3000
+    ],
+    "minPrice": 995,
+    "maxPrice": 3300,
+    "priceNote": "菜單頁寫的是雙人套餐，從特選井緻豬肉 1,990 到元日全和牛 6,600，這裡除以二，加一成清潔費。原崇德店 2026/6/30 結束；新崇德店該年 8 月仍在籌備，沒有放上地圖。",
+    "sourceUrl": "https://elainelife.com/taichung-lao-jing/",
+    "sourceLabel": "Elaine 藥師",
+    "branches": [
+      {
+        "id": "laojing-1",
+        "branchName": "美村店",
+        "address": "臺中市西區美村路一段289號",
+        "lat": 24.147168,
+        "lng": 120.661855
+      },
+      {
+        "id": "laojing-2",
+        "branchName": "福科店",
+        "address": "臺中市西屯區福科路18號",
+        "lat": 24.179365,
+        "lng": 120.636623
+      }
+    ]
+  },
+  {
+    "id": "kazama",
+    "name": "燒肉風間",
+    "verified": true,
+    "tiers": [
+      1000,
+      1500,
+      3000
+    ],
+    "minPrice": 1240,
+    "maxPrice": 2540,
+    "priceNote": "2025 年公益店菜單報導為雙人 2,480、2,980、3,480、5,080，這裡除以二。同篇寫 Fusion 每人平均約 1,500。福科店 2026 年食記的 Fusion 雙人 3,280，換算一人 1,640。加一成。",
+    "sourceUrl": "https://www.harpersbazaar.com.tw/life/food/g64182963/kazama-taichung-reopen/",
+    "sourceLabel": "Harper's BAZAAR",
+    "branches": [
+      {
+        "id": "kazama-1",
+        "branchName": "公益店",
+        "address": "臺中市南屯區公益路二段171之1號",
+        "lat": 24.150662,
+        "lng": 120.647693
+      },
+      {
+        "id": "kazama-2",
+        "branchName": "老虎城店",
+        "address": "臺中市西屯區河南路三段120號7樓",
+        "lat": 24.164352,
+        "lng": 120.638443
+      },
+      {
+        "id": "kazama-3",
+        "branchName": "福科店",
+        "address": "臺中市西屯區福科路158號",
+        "lat": 24.181699,
+        "lng": 120.626487
+      }
+    ]
+  },
+  {
+    "id": "oogura",
+    "name": "大股熟成燒肉專門",
+    "verified": true,
+    "tiers": [
+      800
+    ],
+    "minPrice": 800,
+    "maxPrice": 800,
+    "priceNote": "2026 年整理表寫每人低消 800、套餐 3,260 起。3,260 沒有寫是不是一人，不放進級距。大安／公益店現址是公益路 282 之 2 號 2 樓，不是舊的大安街。",
+    "sourceUrl": "https://travelclub.blog/14423",
+    "sourceLabel": "Asta的旅行者案內所",
+    "branches": [
+      {
+        "id": "oogura-1",
+        "branchName": "公益店",
+        "address": "臺中市西區公益路282之2號2樓",
+        "lat": 24.151017,
+        "lng": 120.653726
+      },
+      {
+        "id": "oogura-2",
+        "branchName": "中科店",
+        "address": "臺中市西屯區福林路162號",
+        "lat": 24.186934,
+        "lng": 120.61487
+      },
+      {
+        "id": "oogura-3",
+        "branchName": "北屯店",
+        "address": "臺中市北屯區崇德路二段296號",
+        "lat": 24.176068,
+        "lng": 120.686033
+      },
+      {
+        "id": "oogura-4",
+        "branchName": "南屯店",
+        "address": "臺中市南屯區文心南路56號",
+        "lat": 24.136091,
+        "lng": 120.646756
+      }
+    ]
+  },
+  {
+    "id": "home",
+    "name": "HOME燒肉",
+    "verified": true,
+    "tiers": [
+      500,
+      800,
+      1000
+    ],
+    "minPrice": 599,
+    "maxPrice": 989,
+    "priceNote": "吃到飽 599、799、989，不分平假日。每人低消 599 再加一成，限時 120 分鐘。",
+    "sourceUrl": "https://supertaste.tvbs.com.tw/food/348743",
+    "sourceLabel": "食尚玩家",
+    "branches": [
+      {
+        "id": "home-1",
+        "branchName": "永春店",
+        "address": "臺中市南屯區永春東七路845號2樓",
+        "lat": 24.14881,
+        "lng": 120.633387
+      },
+      {
+        "id": "home-2",
+        "branchName": "逢甲店",
+        "address": "臺中市西屯區河南路二段256號",
+        "lat": 24.175628,
+        "lng": 120.649689
+      },
+      {
+        "id": "home-3",
+        "branchName": "綠園道店",
+        "address": "臺中市西區五權六街59號",
+        "lat": 24.135695,
+        "lng": 120.663174
+      }
+    ]
+  },
+  {
+    "id": "honkaku",
+    "name": "本格和牛燒肉放題",
+    "verified": true,
+    "tiers": [
+      800,
+      1000,
+      1500
+    ],
+    "minPrice": 838,
+    "maxPrice": 1588,
+    "priceNote": "官網：經典 838／888、本格 938／988、和牛盛宴 1,488／1,588，斜線前後是平日午餐與其他時段。大里店 2026 年報導標永久歇業，已拿掉。",
+    "sourceUrl": "https://www.jhujian.com.tw/honkakuwagyu/tw/menu",
+    "sourceLabel": "築間官網",
+    "branches": [
+      {
+        "id": "honkaku-1",
+        "branchName": "崇德店",
+        "address": "臺中市北屯區崇德路三段77號",
+        "lat": 24.18405,
+        "lng": 120.685899
+      }
+    ]
+  },
+  {
+    "id": "nikujikaku",
+    "name": "肉次方燒肉放題",
+    "verified": true,
+    "tiers": [
+      800,
+      1000,
+      1500
+    ],
+    "minPrice": 698,
+    "maxPrice": 1698,
+    "priceNote": "官網方案：真實の肉 698、雷擊の肉 798、進擊の肉 898，另有 998 與 1,698。加一成。同桌須同一價位。",
+    "sourceUrl": "https://www.powerofmeat.com.tw/news",
+    "sourceLabel": "肉次方官網",
+    "branches": [
+      {
+        "id": "nikujikaku-1",
+        "branchName": "文心崇德店",
+        "address": "臺中市北屯區文心路四段585號1樓",
+        "lat": 24.172562,
+        "lng": 120.684048
+      },
+      {
+        "id": "nikujikaku-2",
+        "branchName": "文心五權西店",
+        "address": "臺中市南屯區五權西路二段273號2樓",
+        "lat": 24.13979,
+        "lng": 120.647187
+      }
+    ]
+  },
+  {
+    "id": "sanshan",
+    "name": "三山燒肉",
+    "verified": true,
+    "tiers": [
+      800,
+      1000,
+      1500,
+      2000
+    ],
+    "minPrice": 840,
+    "maxPrice": 2340,
+    "priceNote": "雙人套餐 1,680–4,680，換算一人 840–2,340。食記另寫頂級豬豬雙人 2,080、美日和牛雙人 2,880。低消每人 200，加一成。",
+    "sourceUrl": "https://niniandblue.com/blog/post/sanshan",
+    "sourceLabel": "Nini and Blue",
+    "branches": [
+      {
+        "id": "sanshan-1",
+        "branchName": "朝富店",
+        "address": "臺中市西屯區朝富路258號",
+        "lat": 24.163319,
+        "lng": 120.635311
+      },
+      {
+        "id": "sanshan-2",
+        "branchName": "文心店",
+        "address": "臺中市南屯區文心路一段536號",
+        "lat": 24.153461,
+        "lng": 120.647074
+      }
+    ]
+  },
+  {
+    "id": "itto",
+    "name": "一頭牛日式燒肉",
+    "verified": true,
+    "tiers": [
+      300,
+      500,
+      800,
+      1000,
+      1500,
+      2000
+    ],
+    "minPrice": 333,
+    "maxPrice": 1888,
+    "priceNote": "公益店食記：一人專屬套餐 333–1,888；雙人牛宴 1,999、全牛完食 3,680，換算一人約 1,000 與 1,840。加一成。",
+    "sourceUrl": "https://shin.tw/cow-yakiniku/",
+    "sourceLabel": "新台中的100種玩法",
+    "branches": [
+      {
+        "id": "itto-1",
+        "branchName": "公益店",
+        "address": "臺中市南屯區公益路二段162號",
+        "lat": 24.151045,
+        "lng": 120.647705
+      },
+      {
+        "id": "itto-2",
+        "branchName": "崇德店",
+        "address": "臺中市北屯區崇德路三段197號",
+        "lat": 24.187607,
+        "lng": 120.686026
+      }
+    ]
+  },
+  {
+    "id": "shounichi",
+    "name": "昭日堂燒肉",
+    "verified": true,
+    "tiers": [
+      1500,
+      2000
+    ],
+    "minPrice": 1490,
+    "maxPrice": 2440,
+    "priceNote": "食尚玩家：經典三國和牛雙人 2,980、三人 4,430；全日和雙人 4,880。代烤雙人最低 3,580。這裡按人數換算。",
+    "sourceUrl": "https://supertaste.tvbs.com.tw/food/362001",
+    "sourceLabel": "食尚玩家",
+    "branches": [
+      {
+        "id": "shounichi-1",
+        "branchName": "本店",
+        "address": "臺中市南屯區大墩十一街345號1樓",
+        "lat": 24.148632,
+        "lng": 120.6448
+      }
+    ]
+  },
+  {
+    "id": "waku",
+    "name": "瓦庫燒肉",
+    "verified": true,
+    "tiers": [
+      1000
+    ],
+    "minPrice": 990,
+    "maxPrice": 1190,
+    "priceNote": "2026 年 11 月食記寫套餐是雙人或三人、單價 2,000 元起。Asta 表列 1,980 與 2,380，沒有寫人數。這裡先把這三個數字除以二，若原文已是一人價，地圖上的級距會偏低。",
+    "sourceUrl": "https://travelclub.blog/9690",
+    "sourceLabel": "Asta的旅行者案內所",
+    "branches": [
+      {
+        "id": "waku-1",
+        "branchName": "本店",
+        "address": "臺中市中區民權路16號",
+        "lat": 24.136139,
+        "lng": 120.682157
+      }
+    ]
+  },
+  {
+    "id": "tsukimi",
+    "name": "月見里山炭火燒肉",
+    "verified": true,
+    "tiers": [
+      1500,
+      2000
+    ],
+    "minPrice": 1400,
+    "maxPrice": 1900,
+    "priceNote": "2026 年 7 月菜單：雙人套餐里山 2,800、月見 3,800，換算一人 1,400 與 1,900，結帳另加一成。",
+    "sourceUrl": "https://picnicstory.tw/tsukimi-satoyama-yakiniku-taichung/",
+    "sourceLabel": "野餐故事（轉述官網菜單）",
+    "branches": [
+      {
+        "id": "tsukimi-1",
+        "branchName": "崇德館",
+        "address": "臺中市北屯區崇德九路520號",
+        "lat": 24.187027,
+        "lng": 120.687071
+      }
+    ]
+  },
+  {
+    "id": "nakayama",
+    "name": "燒肉中山",
+    "verified": true,
+    "tiers": [
+      1500,
+      2000
+    ],
+    "minPrice": 1340,
+    "maxPrice": 2040,
+    "priceNote": "官網台中菜單下載的雙人套餐約 2,680–4,080，這裡除以二。官網另有中山 Red Label，價目頁沒有分開，先用同一組數字。",
+    "sourceUrl": "https://www.zonzen.com.tw/download/menu-taichung/",
+    "sourceLabel": "燒肉中山官網菜單",
+    "branches": [
+      {
+        "id": "nakayama-1",
+        "branchName": "大墩店",
+        "address": "臺中市南屯區大墩路531號",
+        "lat": 24.148987,
+        "lng": 120.649547
+      },
+      {
+        "id": "nakayama-2",
+        "branchName": "Red Label",
+        "address": "臺中市北屯區崇德路三段865號5樓",
+        "lat": 24.201397,
+        "lng": 120.686475
+      }
+    ]
+  },
+  {
+    "id": "chengju",
+    "name": "澄居烤物燒肉",
+    "verified": true,
+    "tiers": [
+      800,
+      1500
+    ],
+    "minPrice": 700,
+    "maxPrice": 1493,
+    "priceNote": "低消約 700–800。雙人套餐 1,790 起，換算一人約 895；三人套餐 4,190 與 4,480，換算約 1,400–1,500。加一成。",
+    "sourceUrl": "https://maxfoodfun.com/%e3%80%90%e5%8f%b0%e4%b8%ad%e5%8c%97%e5%8d%80%e7%87%92%e8%82%89%e6%8e%a8%e8%96%a6%e3%80%91%e6%be%84%e5%b1%85%e7%83%a4%e7%89%a9%e7%87%92%e8%82%89%e6%bc%a2%e5%8f%a3%e5%ba%97%ef%bd%9c2790%e5%85%83/",
+    "sourceLabel": "食記",
+    "branches": [
+      {
+        "id": "chengju-1",
+        "branchName": "中科店",
+        "address": "臺中市西屯區西屯路三段166之53號",
+        "lat": 24.188791,
+        "lng": 120.616883
+      },
+      {
+        "id": "chengju-2",
+        "branchName": "文心店",
+        "address": "臺中市南屯區文心路一段132號",
+        "lat": 24.140655,
+        "lng": 120.646992
+      },
+      {
+        "id": "chengju-3",
+        "branchName": "漢口店",
+        "address": "臺中市北區漢口路四段72之3號",
+        "lat": 24.166855,
+        "lng": 120.675687
+      }
+    ]
+  },
+  {
+    "id": "kanpai",
+    "name": "老乾杯",
+    "verified": true,
+    "tiers": [
+      1500,
+      2000
+    ],
+    "minPrice": 1449,
+    "maxPrice": 2380,
+    "priceNote": "官網菜單：日本和牛菲力牛排拼盤 1,449 元一人。季節和牛套餐每人 2,380，兩家台中店都供應。第三方整理的 2,080 匠套餐與官網現頁不符，沒有採用。",
+    "sourceUrl": "https://www.kanpaiclassic.com.tw/zh/menu",
+    "sourceLabel": "KANPAI CLASSIC 官網",
+    "branches": [
+      {
+        "id": "kanpai-1",
+        "branchName": "市政店",
+        "address": "臺中市西屯區文心路二段209號1樓",
+        "lat": 24.159949,
+        "lng": 120.647538
+      },
+      {
+        "id": "kanpai-2",
+        "branchName": "新光店",
+        "address": "臺中市西屯區臺灣大道三段301號7樓",
+        "lat": 24.165006,
+        "lng": 120.643398
+      }
+    ]
+  },
+  {
+    "id": "huohuo",
+    "name": "火火燒肉販賣所",
+    "verified": true,
+    "tiers": [
+      500,
+      800
+    ],
+    "minPrice": 500,
+    "maxPrice": 800,
+    "priceNote": "報導估算一人約 500–800 元，不是菜單上的單一標價。",
+    "sourceUrl": "https://twfood.tw/%e5%8f%b0%e4%b8%ad%e7%87%92%e8%82%89%e7%be%8e%e9%a3%9f%e6%87%b6%e4%ba%ba%e5%8c%85-40%e5%ae%b6%e6%97%a5%e5%bc%8f%e9%9f%93%e5%bc%8f%e5%90%83%e5%88%b0%e9%a3%bd%e6%8e%a8%e8%96%a6/",
+    "sourceLabel": "台灣美食網",
+    "branches": [
+      {
+        "id": "huohuo-1",
+        "branchName": "中科店",
+        "address": "臺中市西屯區福科路600號",
+        "lat": 24.187091,
+        "lng": 120.613377
+      }
+    ]
+  },
+  {
+    "id": "miyaki",
+    "name": "米炭火燒肉",
+    "verified": true,
+    "tiers": [
+      500,
+      800
+    ],
+    "minPrice": 649,
+    "maxPrice": 700,
+    "priceNote": "個人套餐 678 元起，含自助吧。雙人套餐 1,298 元起，換算一人約 649。Asta 寫每人低消 700。加一成。未滿套餐人數一人酌收 319，不列入成人級距。",
+    "sourceUrl": "https://safood.tw/miyakiniku",
+    "sourceLabel": "剎有其食",
+    "branches": [
+      {
+        "id": "miyaki-1",
+        "branchName": "梅川旗艦店",
+        "address": "臺中市北屯區梅川東路五段87號1樓",
+        "lat": 24.185014,
+        "lng": 120.682338
+      }
+    ]
+  }
+]
